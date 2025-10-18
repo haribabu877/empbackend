@@ -1,0 +1,30 @@
+/* loginForm.css */
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.login-page input {
+  width: 300px;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-page button {
+  padding: 10px 50px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-page p {
+  margin-top: 10px;
+  color: yellowgreen;
+  font-weight: bold;
+}

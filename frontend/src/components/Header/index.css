@@ -1,0 +1,337 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style-type: none;
+}
+
+/* Top Gitex Banner */
+#gitex {
+  width: 100%;
+  display: block;
+}
+
+/* HEADER */
+.header {
+  background-image: url("https://empmonitor.com/wp-content/uploads/2024/05/1-BG.webp");
+  background-size: cover;
+  background-position: center;
+  padding: 20px 5%;
+  color: #fff;
+  font-family: "Comfortaa", sans-serif;
+}
+
+/* NAVBAR */
+.navbar-co {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width:901px){
+  .nav-mob {
+  display: flex;
+  align-items: center;
+}
+}
+@media screen and (max-width:900px){
+  .nav-mob {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90vw;
+}
+}
+.logo {
+  width: 180px;
+  height: 60px;
+  margin-right: 40px;
+}
+
+#burger {
+  display: none;
+  cursor: pointer;
+}
+
+.nav-se {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-se p {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-se p:hover {
+  color: #40ffff;
+}
+
+.login-btn {
+  border-radius: 23px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  height: 40px;
+  width: 120px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #28a1d9;
+}
+
+/* HERO SECTION */
+.main-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.mini-cont {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.header h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  color: #40ffff;
+  margin: 10px 0;
+}
+
+.fusion-title {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.fusion-title span {
+  color: #40ffff;
+}
+
+/* Features list */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 20px;
+  margin-bottom: 20px;
+}
+@media screen and (max-width:768px) {
+  .features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 20px;
+  margin-bottom: 20px;
+  margin-left: -80px;
+}
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  width: 200px;
+}
+}
+@media screen and (min-width:769px){
+  .features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  width: 170px;
+}
+}
+
+.ft-co {
+  background-color: #28a1d9;
+  height: 26px;
+  width: 26px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ft-img {
+  height: 60px;
+  width: auto;
+  margin: 20px 0;
+}
+
+.butn {
+  background-image: linear-gradient(90deg, #1f3c7a, #28a1d9);
+  border: none;
+  height: 42px;
+  width: 180px;
+  border-radius: 25px;
+  color: #fff;
+  font-family: Comfortaa;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.butn:hover {
+  transform: scale(1.05);
+}
+
+.para {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* CONTACT FORM STYLING */
+.form-container {
+  background: rgba(11, 128, 196, 0.9);
+  border-radius: 16px;
+  padding: 24px;
+  width: 350px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form select {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  background-color: #eaf6ff;
+  color: #333;
+}
+
+.contact-form button {
+  background-color: #004e7c;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #0066a0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1021px) {
+  .nav-se {
+    display: none;
+  }
+
+  #burger {
+    display: block;
+  }
+
+  .main-head {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-container {
+    width: 90%;
+    margin-top: 20px;
+  }
+
+  .features {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .fusion-title {
+    font-size: 14px;
+  }
+
+  .features li span {
+    font-size: 12px;
+  }
+
+  .butn {
+    width: 160px;
+    height: 38px;
+    font-size: 13px;
+  }
+}
+
+/* MOBILE NAV MENU - RIGHT TO LEFT TRANSITION */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  background: rgba(0, 78, 124, 0.97);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  transform: translateX(100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform 0.4s ease-in-out, opacity 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+.mobile-menu p {
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.mobile-menu p:hover {
+  color: #40ffff;
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (min-width: 1025px) {
+  .mobile-menu {
+    display: none;
+  }
+}
